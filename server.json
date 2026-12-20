@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.IRL-MCPs/submit-my-dir-mcp",
+  "description": "Launch your product across 50+ startup & AI directories",
+  "version": "1.0.0",
+  "websiteUrl": "https://submitmydir.com",
+  "repository": {
+    "url": "https://github.com/IRL-MCPs/submit-my-dir-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://submitmydir.com/mcp"
+    }
+  ]
+}

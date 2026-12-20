@@ -1,0 +1,15 @@
+{
+  "name": "submit-my-dir",
+  "version": "1.0.0",
+  "description": "Human-verified product launches across top startup, SaaS, AI, and MCP plugin directories with a live submission checklist.",
+  "displayName": "SubmitMyDir",
+  "publisher": "irl-mcps",
+  "homepage": "https://submitmydir.com",
+  "repository": "https://github.com/IRL-MCPs/submit-my-dir-mcp",
+  "logo": "./assets/icon.png",
+  "mcpServers": {
+    "submit-my-dir": {
+      "url": "https://submitmydir.com/mcp"
+    }
+  }
+}

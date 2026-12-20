@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "submit-my-dir": {
+      "type": "http",
+      "url": "https://submitmydir.com/mcp"
+    }
+  }
+}
